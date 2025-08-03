@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wikifake</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>C418</h1>
+        <p>O criador das masterpieces musicais do Minecraft</p>
+    </header>
+    <nav class="navbar">
+        <ul>
+            <li><a href="#historias">Lore</a></li>
+            <li><a href="#curiosidades">Curiosidades</a></li>
+            <li><a href="#referencias">Referências</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        
+        <section id="historias">
+            <div class="loretext">
+                <h2>Lore</h2>
+                <p> Daniel Rosenfeld, vulgo C418, de 09/05/1989, é músico, produtor e engenheiro de som, 
+                    esse calabrezo criou a trilha sonora do Minecraft, lançando albuns como 
+                    <strong>"Minecraft, Volume Alpha"</strong> e <strong>"Minecraft, Volume Beta"</strong>.</p>
+            </div> 
+            <div class="loreimg">
+                <img src="img/C418.jpg" alt="coiso.png">
+                <figcaption>Daniel Rosenfeld - C418</figcaption>
+            </div>
+        </section>
+
+        <section id="curiosidades">
+            <h2>Curiosidades</h2>
+            <ul>
+                <li>C418 começou a fazer música ainda na adolescência, usando programas simples como Schism Tracker.</li> <br>
+                <li>Além de Minecraft, C418 já compôs para outros jogos e projetos indies, como Cookie Clicker.</li> <br>
+                <li>Os álbuns Volume Alpha e Volume Beta, foram aclamados mundialmente e são considerados ums dos mais influentes na história dos videogames.</li> <br>
+                <li>Em 2023, a trilha sonora original do Minecraft foi incluída no acervo do Museum of Modern Art (MoMA) como parte de uma exibição sobre o impacto cultural dos games.</li> <br>
+                <li>C418 lançou a maioria de suas músicas de forma independente, sem o apoio de gravadoras.</li> <br>
+            </ul>
+        </section>
+
+        <section id="tabela">
+            <table border="6">
+                <thead>
+                    <tr>
+                        <th>Ano</th>
+                        <th>Álbum</th>
+                        <th>Formato</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2011</td>
+                        <td>Minecraft, Volume Alpha</td>
+                        <td>Digital / Físico</td>
+                    </tr>
+                    <tr>
+                        <td>2013</td>
+                        <td>Minecraft Volume Beta</td>
+                        <td>Digital / Físico</td>
+                    </tr>
+                    <tr>
+                        <td>2014</td>
+                        <td>148</td>
+                        <td>Digital</td>
+                    </tr>
+                    <tr>
+                        <td>2020</td>
+                        <td>Excursions</td>
+                        <td>Digital / Vinil</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section> <br>
+
+        <section id="citacao">
+            <blockquote><i>"C418 é o caneta azul do Minecraft"</i></blockquote>
+            <cite><i>Markus Persson - Notch</i></cite>
+        </section>
+
+        <section id="referencias">
+            <h2>Referências</h2>
+            <ul>
+                <li><a href="https://pt.wikipedia.org/wiki/C418">> Fonte das informações completamente verdadeiras <</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>Última atualização em 32/13/2061</p>
+    </footer>
+
+    <button id="botao"><img src="img/dark-theme.svg" alt="dark-theme"></button>
+
+    <script>
+        const botao = document.getElementById("botao")
+        const body = document.body
+        const header = document.querySelector('header')
+        const footer = document.querySelector('footer')
+        const main = document.querySelector('main')
+        const navbar = document.querySelector('nav')
+
+        botao.addEventListener('click', () => {
+            body.classList.toggle('darkmode');
+            header.classList.toggle('darkmode');
+            footer.classList.toggle('darkmode');
+            main.classList.toggle('darkmode');
+            navbar.classList.toggle('darkmode');
+        })
+
+    </script>
+</body>
+</html>
